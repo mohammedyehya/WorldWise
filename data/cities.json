@@ -1,0 +1,16 @@
+{
+  "cities": [
+    {
+      "cityName": "Castello de la Plana",
+      "country": "Spain",
+      "emoji": "🇪🇸",
+      "date": "2025-10-24T09:14:06.774Z",
+      "notes": "",
+      "position": {
+        "lat": "40.01091861980629",
+        "lng": "-0.08909225463867188"
+      },
+      "id": 1
+    }
+  ]
+}
